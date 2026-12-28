@@ -7,14 +7,14 @@
        width="480" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://linkedin.com/in/negar-pirasteh">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://negarprh.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-2E6B5A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-</p>
+</p> -->
 
 
 ### 👩‍💻 About Me
